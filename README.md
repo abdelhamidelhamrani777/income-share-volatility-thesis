@@ -4,7 +4,7 @@
 
 Master's thesis by **Abdelhamid El Hamrani**, M2 Economic Analysis and Public Policy, Faculty of Governance, Economics and Social Sciences (FGSES), Mohammed VI Polytechnic University (UM6P). Supervisor: **Prof. Ramses Abul Naga**. Academic year 2025–2026.
 
-**[Read the thesis (PDF)](thesis.pdf)**
+**[Read the thesis (PDF)](https://abdelhamidelhamrani777.github.io/income-share-volatility-thesis/thesis.pdf)** · [Download](https://github.com/abdelhamidelhamrani777/income-share-volatility-thesis/raw/main/thesis.pdf)
 
 ## About
 
@@ -22,7 +22,7 @@ It models the conditional variance of the income shares of fifteen quantile grou
 
 | File | Content |
 | --- | --- |
-| [`thesis.pdf`](thesis.pdf) | The full thesis (89 pages) |
+| [`thesis.pdf`](https://abdelhamidelhamrani777.github.io/income-share-volatility-thesis/thesis.pdf) | The full thesis (89 pages) |
 | [`code/Thesis_Code.do`](code/Thesis_Code.do) | Stata code for all fifteen quantile groups |
 
 ## Running the code
